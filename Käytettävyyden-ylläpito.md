@@ -14,8 +14,6 @@ Palauttaminen:
 
 **Differentaalivarmistusstratergiassa** palautetaan ensin täysvarmistus ja sitten viimeisin differentiaalivarmistus. Ajan myötä differentaalivarmistusten ottamiseeen tarvittava aika kasvaa ja kaikkia järjestelmiä ei voi käyttää silloin, kun varmistusta ollaan ottamassa.
 
-
-
 **Inkrementaalivarmistuksessa** palautetaan ensin täysvarmistus ja kaikki inkrementaalivarmistukset samassa järjestyksessä kuin ne on otettu. Päivittäisen inkrementaalivarmistuksen vaatima aika pysyy "lyhyenä", mutta palautusaika yleensä pidempi kuin viimeisen differentiaalivarmistuksen tekniikassa.
 
 ### Miten hoidetaan varmistusten välillä lisätyt tai muutetut tiedot
@@ -29,4 +27,4 @@ Varmistusten välillä muuttuneet tiedot eivät sisälly varmuuskopioihin. Niide
 
 Palautus: Täysvarmistus + viimeinen differentaalikopio / kaikki inkrementaalikopiot + häntäloki (tail log)
 
-**Palauttamista pitää säännöllisesti testata testiympäristössä**
+**Palauttamista pitää säännöllisesti testata testiympäristössä**, varnistusmedian sisältö pitää myös verrata alkuperäiseen mediaan -> verify.
