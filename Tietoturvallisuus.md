@@ -74,4 +74,6 @@ Tehtävänäsi on lähteä ryhmäsi kanssa miettimään riskejä:
 * "Mikä tapahtuma voisi vaarantaa tietoturvallisuuden?"
 * Mihin tietoturvallisuuden osa-alueeseen tai -alueisiin se vaikuttaisi?"
 
-Kartoituksen apuvälineisiin käytetään mielenkarttoja (maid map), jolloin
+Kartoituksen apuvälineisiin käytetään mielenkarttoja (maid map), jolloin tapahtumien (incident) väliset yhteydet saadaan näkyviin.
+
+![image](https://user-images.githubusercontent.com/77729495/190671803-694ecda1-4124-493d-8fff-29c627638ce3.png)
