@@ -48,6 +48,7 @@ Miten usein riskin todennäköisesti realisoituu esim.
 * N. viiden vuoden sisällä 2 pistettä
 * Vuoden-parin välein 3 pistettä
 * Useammin 4 pistettä
+![image](https://user-images.githubusercontent.com/77729495/190670036-ee71bca5-0bee-4797-8130-dcf91b58b799.png)
 
 Organisaation ylin johto määrittelee hyväksyttävän riskin rajat eli kuinka yleinen tai vaikutuksiltaan suuri riski voidaan hyväksyä.
 
