@@ -13,4 +13,7 @@ DBAnalysis      User | SQL Server Analysis Service
 DBIntegration   User | SQL Integration Services (SIS)
 DBServer        User | SQL Server Database engine
 
-Kaikkien palvelutunnusten salasana on 'Q2werty
+Kaikkien palvelutunnusten salasana on 'Q2werty'
+
+## Palomuuri
+Tietokantapalvelimien paikalliseen palomuuriin on tehty sääntö 'SQL Server', joka sallii sisään tulevan liikenteen 'TPC' -portin '1433'.
