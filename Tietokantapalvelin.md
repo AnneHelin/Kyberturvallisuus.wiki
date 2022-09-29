@@ -7,7 +7,7 @@ Tietokantapalvelemien keskitettyä hallintaa varten luotiin seuraavat työkalut
 Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö 'SQLServe', joka sallii sisääntulevan liikenteen 'TPC'- portin '1433'.
 
 | Name | Type | Desciption |
-|--|--|--|
+|---|---|---|
 DBAgent User | Hallinta-agentti
 DBAnalysis      User | SQL Server Analysis Service
 DBIntegration   User | SQL Integration Services (SIS)
