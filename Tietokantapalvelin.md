@@ -21,11 +21,12 @@ Asennuksen initialisaatiotiedosto: C:\Program Files\Microsoft SQL Server\150\Set
 ## SQL Server -palvelutilit
 Tietokantapalvelemien keskitettyä hallintaa varten luotiin seuraavat tunnukset:
 
-| **Name** | **Type** | **Description** |
-| DBAgent | User | Hallinta-agentti |
-| DBAnalysis | User | SQL Server Analysis Service |
-| DBIntergration | User | SQL Integration Services (SIS) |
-| DBServer | User | SQL Server Database engine |
+| Name | Type |Description |
+|---|---|---|
+ DBAgent | User | Hallinta-agentti
+ DBAnalysis | User | SQL Server Analysis Service |
+ DBIntergration | User | SQL Integration Services (SIS) |
+ DBServer | User | SQL Server Database engine |
 
 Kaikkien tunnusten salasana on `Q2werty`
 
