@@ -54,27 +54,9 @@ Kaikkien palvelutunnusten salasana on 'Q2werty'
 ## Palomuuri
 Tietokantapalvelimien paikalliseen palomuuriin on tehty sääntö `SQL Server`, joka sallii sisään tulevan liikenteen 'TPC' -portin '1433'.
 
-|**Name** | SQL Server | **Group** | **Profile** | Domain | **Enable** | Yes | **Action**| Allow | **Overribe** | No | **Program** | Any | **Local Address** | Any | **Remote Address** | Any | **Protocol** | TCP | **Local Port** | 1433 | **Remote Port** | Any | **Authorized Users** | Any | **Authorized Computers** | Any | **Authorized Local Principals** | Any | **Local User Owner** | Any | **Application Package** | Any |
-**SQL Server** | **Domain | Yes |  
 
-Palomuurinsäänön asetukset
 
-Name,Group,Profile,Enabled,Action,Override,Program,Local Address,Remote Address,Protocol,Local Port,Remote Port,Authorized Users,Authorized Computers,Authorized Local Principals,Local User Owner,Application Package,
-SQL Server,,Domain,Yes,Allow,No,Any,Any,Any,TCP,1433,Any,Any,Any,Any,Any,Any,
+Name | Group | Profile | Enabled | Action | Override | Program | Local Address | Remote Address | Protocol | Local Port | Remote Port | Authorized Users | Authorized Computers | Authorized Local Principals | Local User Owner | Application Package
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+SQL Server |   | Domain | Yes | Allow | No | Any | Any | Any | TCP | 1433 | Any | Any | Any | Any | Any | Any
 
-**SQL Server protokollat**
-
-Palvelimella on käytössä seuraavat protokollat
-
-| Protocol Name | Status |
-|---|---|---|
-Shared Memory | Enable
-Named Pipes | Enable
-TCP/IP | Enable
-
-Management Studio ja muut asiakasohjelmistot käyttävät seuraavia protokollia:
-
-|**Name** | **Order** | **Enabled** |
- Shared Memory | 1 | Enabled |
- TCP/IP | 2 | Enabled |
- Named Pipes | 3 | Enabled |
