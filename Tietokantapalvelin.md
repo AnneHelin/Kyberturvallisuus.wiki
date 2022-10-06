@@ -54,8 +54,8 @@ Kaikkien palvelutunnusten salasana on 'Q2werty'
 ## Palomuuri
 Tietokantapalvelimien paikalliseen palomuuriin on tehty sääntö 'SQL Server', joka sallii sisään tulevan liikenteen 'TPC' -portin '1433'.
 
-|**Name** | **Group** | **Profile** | **Enable** | **Action **| **Overribe** | **Program** | **Local Address** | **Remote Address** | **Protocol** |** Local Port **| **Remote Port** | **Authorized Users** | **Authorized Computers** | **Authorized Local Principals** | **Local User Owner** | **Application Package** |
-SQL Server | Domain | Yes |  
+|**Name** | **Group** | **Profile** | **Enable** | **Action**| **Overribe** | **Program** | **Local Address** | **Remote Address** | **Protocol** | **Local Port** | **Remote Port** | **Authorized Users** | **Authorized Computers** | **Authorized Local Principals** | **Local User Owner** | **Application Package** |
+**SQL Server** | **Domain | Yes |  
 
 SQL Server |   |  Domain | Yes | Allow | No | Any | Any | Any  
 
