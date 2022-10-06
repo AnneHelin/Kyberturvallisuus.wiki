@@ -66,7 +66,7 @@ SQL Server,,Domain,Yes,Allow,No,Any,Any,Any,TCP,1433,Any,Any,Any,Any,Any,Any,
 
 Palvelimella on käytössä seuraavat protokollat
 
-| **Protocol Name** | **Status**
+| Protocol Name | Status |
 |---|---|---|
 Shared Memory | Enable
 Named Pipes | Enable
