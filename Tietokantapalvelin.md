@@ -1,6 +1,9 @@
 # SQL Server
 Verkkoon on asennettu tietokantapalvelin **DBserver1**, joka käyttää Microsoft SQL Server Standard 2019 tietokantamoottori.
 
+![image](https://user-images.githubusercontent.com/77729495/194236375-132c5d7f-df4b-4959-947b-3e5c72b8aed7.png)
+
+
 ## SQL Server -palvelutilit
 Tietokantapalvelemien keskitettyä hallintaa varten luotiin seuraavat työkalut
 ## Palomuuri
