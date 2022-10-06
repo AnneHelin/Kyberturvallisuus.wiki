@@ -73,8 +73,8 @@ Named Pipes | Enable
 TCP/IP | Enable
 
 Management Studio ja muut asiakasohjelmistot käyttävät seuraavia protokollia:
-|---|---|---|
-**Name** | **Order** | **Enabled** |
+
+|**Name** | **Order** | **Enabled** |
  Shared Memory | 1 | Enabled |
  TCP/IP | 2 | Enabled |
  Named Pipes | 3 | Enabled |
