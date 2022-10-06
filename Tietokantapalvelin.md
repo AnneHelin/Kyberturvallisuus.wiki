@@ -30,6 +30,14 @@ Tietokantapalvelemien keskitettyä hallintaa varten luotiin seuraavat tunnukset:
 
 Kaikkien tunnusten salasana on `Q2werty`
 
+Palvelutunnukset voidaan luoda käyttämällä
+
+| Name | Type | Description
+|---|---|---|
+DBAgent | User
+DBAnalysis | User
+DBIntegration | User 
+DBServer | User
 
 ## Palomuuri
 Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö 'SQLServe', joka sallii sisääntulevan liikenteen 'TPC'- portin '1433'.
