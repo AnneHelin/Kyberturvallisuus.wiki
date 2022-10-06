@@ -1,7 +1,21 @@
 # SQL Server
 Verkkoon on asennettu tietokantapalvelin **DBserver1**, joka käyttää Microsoft SQL Server Standard 2019 tietokantamoottori.
 
-![image](https://user-images.githubusercontent.com/77729495/194236375-132c5d7f-df4b-4959-947b-3e5c72b8aed7.png)
+´´´Asennushakemisto: C:\Program Files\Microsoft SQL Server\
+Instanssi: MSSQLSERVER
+Järjestelmätietokannat: C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\DATA
+Tavalliset tietokannat: C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\DATA
+Tapahtumaloki: C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\DATA
+Varmuuskopiot: C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\BACKUP
+
+Analysis service
+Datahakemisto: C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Data
+Lokihakemisto: C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Log
+Väliaikaishakemisto: C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Temp
+Varmuuskopiot: C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Backup
+
+Asennuksen initialisaatiotiedosto: C:\Program Files\Microsoft SQL Server\150\Setup Boostrap\Log\20220922_112529\ConfigurationFile.ini'''
+
 
 
 ## SQL Server -palvelutilit
